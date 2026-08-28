@@ -1,0 +1,40 @@
+{
+    "profile": {
+        "name": "mohit singh",
+        "daily_goal": 13.0
+    },
+    "daily_records": [
+        {
+            "date": "2026-08-26",
+            "physics": 3.0,
+            "chemistry": 3.0,
+            "biology": 5.0,
+            "total_hours": 11.0,
+            "questions": 56,
+            "correct": 45,
+            "accuracy": 80.36
+        }
+    ],
+    "mock_tests": [
+        {
+            "name": "minor test 1",
+            "date": "2026-08-04",
+            "physics": 150,
+            "chemistry": 168,
+            "biology": 300,
+            "total": 618
+        }
+    ],
+    "study_plans": [],
+    "chapters": {
+        "Physics": {
+            "thdm": "Completed"
+        },
+        "Chemistry": {},
+        "Biology": {
+            "cell": "Completed"
+        }
+    },
+    "revisions": [],
+    "motivation": "Believe in yourself and stay consistent."
+}
